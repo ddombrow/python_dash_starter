@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+*.egg-info/
+dist/
+.pytest_cache/
+.ruff_cache/
+
+# Database
+backend/data/db.sqlite3
+
+# Environment
+.env
+backend/.env
+
+# macOS
+.DS_Store
+
+# Editors
+.idea/
+.vscode/
+*.swp
