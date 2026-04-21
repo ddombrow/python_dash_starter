@@ -7,7 +7,7 @@ dependencies = [
     "uvicorn[standard]>=0.30.0",
     "pydantic-settings>=2.3.0",
     "python-multipart>=0.0.9",
-    "aiosqlite>=0.20.0",
+    "aiosqlite>=0.22.1",
     "faker>=40.13.0",
 ]
 
